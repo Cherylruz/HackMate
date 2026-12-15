@@ -6,11 +6,11 @@ A beginner-friendly, AI-assisted penetration testing helper with a browser chat 
 
 ## Screenshots
 
-![HackMate chat interface](screenshots/chat_interface.png)
+![HackMate chat interface](chat_interface.png)
 
 TinyLlama running locally through Ollama:
 
-![TinyLlama in Ollama](screenshots/ollama_tinyllama.png)
+![TinyLlama in Ollama](ollama_tinyllama.png)
 
 ## How it works
 
